@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-30",
   "source": "https://github.com/amutaal122/ai-engineer-master",
   "counts": {
     "skills": 86,
@@ -235,7 +235,7 @@
       "id": "ai-engineer-master",
       "name": "ai-engineer-master",
       "domain": "Meta",
-      "description": "Master skill system for AI/ML/Data Science engineers — 59 skills, 12 agents, 7-phase pipeline covering research through production operations.",
+      "description": "Complete AI/ML/Data Science engineering system — 86 skills, 26 agents, 11 commands, 5 workflows. Routes any engineering task from ticket to production and back: research, design, build, verify, review, ship, operate, learn. Use as the entry point for any non-trivial engineering work.",
       "triggers": [
         "ai engineer",
         "ml engineer",
@@ -247,7 +247,10 @@
         "full stack ai",
         "production ai",
         "ai pipeline",
-        "master pipeline"
+        "master pipeline",
+        "developer workflow",
+        "ship a feature",
+        "complete workflow"
       ],
       "path": ".claude/skills/ai-engineer-master/SKILL.md"
     },
