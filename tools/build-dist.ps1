@@ -65,6 +65,8 @@ New-Zip -Destination "dist/ai-engineer-master-complete.zip" -Include @(
   'tools/assistant/build-assistant.js',
   'tools/assistant/gen-kb.js',
   'tools/build-dist.ps1',
+  'tools/build-master.js',
+  'tools/master-header.md',
   'README.md',
   'SKILLS.json',
   'install.sh',

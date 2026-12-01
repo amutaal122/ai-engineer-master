@@ -241,7 +241,7 @@ Make the shape of Claude's reasoning visible:
 
 The reasoning graph is embedded in `COMMON-GROUND.md`:
 
-```markdown
+````markdown
 ## Reasoning Graph
 
 ```mermaid
@@ -251,7 +251,7 @@ flowchart TD
     D1 -->|"weight: 0.2 [alternative]"| P2[Alternative]
     ...
 ```
-```
+````
 
 ### Conversational Interaction
 
